@@ -1,1 +1,2 @@
-# PixelDissolve
+A standard dissolve samples a smooth noise texture at raw UVs, carving tiny sub-pixels out of big pixel-art blocks ("mixels"). Snapping the noise lookup with `_MainTex_TexelSize` forces every sprite pixel to dissolve all-or-nothing, and a hard `step()` paints a crisp 1–2 pixel burning edge that matches your art. Swap the noise or edge color for ice ❄️, ghosts 👻, or teleporting ✨.
+Watch here: https://youtu.be/Vtk-dqsObZM
